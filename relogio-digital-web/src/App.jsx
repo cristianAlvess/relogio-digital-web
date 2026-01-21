@@ -24,7 +24,7 @@ function App() {
       <img
         src={Relogio}
         alt="Relógio Digital"
-        style={{ width: "600px", height: "250px" }}
+        style={{ width: "600px", height: "255px" }}
       />
 
       <p className="hora">{hora}</p>
